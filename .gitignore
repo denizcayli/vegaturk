@@ -1,0 +1,15 @@
+# Claude & AI Assistant files
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+DESIGN.md
+design.md
+PRODUCT.md
+product.md
+vegatürk hakkında/
+
+# IDE & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
